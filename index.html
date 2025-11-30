@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac Segirinya - Graphic Designer</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            padding: 0 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #f5f7fa;
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #222;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        /* Section Layout */
+        section {
+            padding: 70px 40px;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        /* About Section */
+        #about p {
+            max-width: 800px;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .skills ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills li {
+            padding: 8px 15px;
+            background: #eee;
+            border-radius: 5px;
+        }
+
+        /* Portfolio */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .project {
+            background: #fff;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .project img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .project h3 {
+            font-size: 20px;
+            padding: 15px;
+        }
+
+        .project p {
+            padding: 0 15px 10px;
+            font-size: 15px;
+            color: #555;
+        }
+
+        .project a {
+            display: inline-block;
+            padding: 10px 15px;
+            text-decoration: none;
+            color: #222;
+            font-weight: 600;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Services */
+        .services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service {
+            padding: 20px;
+            border-radius: 6px;
+            background: #f5f7fa;
+        }
+
+        .service h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        form {
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 12px;
+            border: none;
+            background: #222;
+            color: #fff;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #fff;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Isaac Segirinya</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Bringing Ideas to Life through Design</h1>
+        <p>Creative Graphic Designer with a passion for visual storytelling.</p>
+        <a href="#portfolio" class="cta-btn">Explore My Work</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hi, I’m Isaac Segirinya, a passionate graphic designer with experience creating logos, branding, posters, digital illustrations, and modern visual content. I aim to bring concepts to life through clean, impactful design.</p>
+
+        <div class="skills">
+            <ul>
+                <li>Adobe Photoshop</li>
+                <li>Illustrator</li>
+                <li>Figma</li>
+                <li>Branding</li>
+                <li>UI Design</li>
+                <li>Poster Design</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <h2>My Portfolio</h2>
+        <div class="grid">
+            <div class="project">
+                <img src="project1.jpg" alt="Project 1">
+                <h3>Brand Identity</h3>
+                <p>A modern branding project showcasing clean shapes and bold colors.</p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="project">
+                <img src="project2.jpg" alt="Project 2">
+                <h3>Logo Design</h3>
+                <p>A minimalistic logo crafted with geometric balance.</p>
+                <a href="#">View Project</a>
+            </div>
+
+            <div class="project">
+                <img src="project3.jpg" alt="Project 3">
+                <h3>Poster Artwork</h3>
+                <p>Creative digital illustration and poster layout.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>My Services</h2>
+        <div class="services-list">
+            <div class="service">
+                <h3>Branding & Logo Design</h3>
+                <p>Unique brand identities that stand out.</p>
+            </div>
+
+            <div class="service">
+                <h3>Poster & Print Design</h3>
+                <p>High-quality visuals for marketing and events.</p>
+            </div>
+
+            <div class="service">
+                <h3>Digital Illustration</h3>
+                <p>Creative illustrations for brands and products.</p>
+            </div>
+
+            <div class="service">
+                <h3>UI / Web Design</h3>
+                <p>Clean and modern user-interface layouts.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Isaac Segirinya. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
